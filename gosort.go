@@ -1,5 +1,5 @@
 // Ziya Pirizada 251ADB128
-// Resources used: ChatGPT, [ADD_CONVERSATION_LINK]
+// Resources used: ChatGPT, [https://chatgpt.com/share/6b1f18f0-24e0-83ed-9dc6-c7c2dc080ea2]
 // Prompt for the five changes marked ChatGPT below: "I understood it. Now let's fix it"
 
 package main
