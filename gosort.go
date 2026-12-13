@@ -37,7 +37,7 @@ func SplitChunks(nums []int, k int) [][]int {
 	start := 0
 	for i := range chunks {
 		end := start + size
-		// Give out the leftover numbers one per chunk, starting from the front. (ChatGPT)
+		// Give out the leftover numbers one per chunk starting from the front. (ChatGPT)
 		if i < extra {
 			end++
 		}
